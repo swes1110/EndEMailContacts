@@ -1,2 +1,2 @@
 # Pinned dependencies with security updates
-requests==2.31.0  # CVE-2023-32681 (SSRF mitigation)
+requests==2.33.0  # Fixes CVE-2024-35195, CVE-2024-47081, CVE-2026-25645
